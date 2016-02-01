@@ -18,6 +18,6 @@ The GHOSTkit build system has multiple points of entry to facilitate easier deve
 # on the Main page, then:
 mkdir build-ghostkit
 cd build-ghostkit
-cmake ../GHOST/ghost-kit/ -DCMAKE_INSTALL_PREFIX={full_build_direcotry}
+cmake ../GHOST/ghost-kit/ -DCMAKE_INSTALL_PREFIX={full_build_direcotry} -DCMAKE_BUILD_TYPE=debug
 gmake
 ```
