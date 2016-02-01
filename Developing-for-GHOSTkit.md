@@ -13,3 +13,10 @@ If you would like to develop for GHOSTkit:
 The GHOSTkit build system has multiple points of entry to facilitate easier development.  The Head of the build tree is the GHOST directory itself.  The CMakeLists.txt file in this directory will build all dependencies and the release version of the plugin.  The ghost-kit subdirectory also contains a CMakeLists.txt file that builds ONLY the plugin (not the dependencies) and requires a  pointer to the previously compiled dependencies.
 
 ### Subproject Example
+``` bash
+# First Compile the full dependency tree as per the instructions on the Main page, then:
+mkdir build-ghostkit
+cd build-ghostkit
+cmake ../GHOST/ghost-kit/ -DCMAKE_INSTALL_PREFIX={dependency_tree_build_direcotry}
+gmake
+```
