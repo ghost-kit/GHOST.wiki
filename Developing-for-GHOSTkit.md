@@ -32,7 +32,7 @@ GHOSTkit Example
 # on the Main page, then:
 mkdir build-ghostkit
 cd build-ghostkit
-cmake ../GHOST/ghost-kit/ -DDEP_TREE={dip_tree_build_dir} -DDEBUG=true
+cmake ../GHOST/ghost-kit/ -DDEP_TREE={dep_tree_build_dir} -DDEBUG=true
 gmake
 ```
 
@@ -42,6 +42,6 @@ LFM Example
 # on the Main page, then:
 mkdir build-lfm
 cd build-lfm
-cmake ../GHOST/ghost-kit/lfm/ -DDEP_TREE={dip_tree_build_dir} -DDEBUG=true
+cmake ../GHOST/ghost-kit/lfm/ -DDEP_TREE={dep_tree_build_dir} -DDEBUG=true
 gmake
 ```
