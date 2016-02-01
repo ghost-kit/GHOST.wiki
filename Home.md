@@ -49,4 +49,3 @@ gmake
 ```
 If your number of cores is greater than the number of cores you requested in you GEYSER session, the build will fail with some very strange POE errors, so don't over-extend the number of build-threads!
 
-## Setting Up Your Development Environment
