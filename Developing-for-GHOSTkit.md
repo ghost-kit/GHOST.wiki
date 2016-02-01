@@ -24,7 +24,7 @@ Here are a couple of examples for building components independent of the full bu
 ```
 These build directories can be used to facilitate rapid startup of development.
 
-**(NOTE: These examples are being updated... they may or may not work yet)**
+**(NOTE: Code is being updated to ensure conformity to these examples.  The examples may not work with all sub projects at this time.  I will remove this note once all projects are updated.)**
 
 GHOSTkit Example 
 ``` bash
