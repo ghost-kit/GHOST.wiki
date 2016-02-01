@@ -47,4 +47,4 @@ cd build
 cmake ../GHOST -DNUM_CORES={number of cores} -DENABLE_ghost=true -Dqt_DISABLE_WEBKIT=true  -DCMAKE_BUILD_TYPE=release
 gmake 
 ```
-If your number of cores is greater than the number of cores you requested in you GEYSER session, the build will fail with some very strange POE errors, so don't over-extent the number of build-threads!
+If your number of cores is greater than the number of cores you requested in you GEYSER session, the build will fail with some very strange POE errors, so don't over-extend the number of build-threads!
