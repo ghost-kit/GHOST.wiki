@@ -32,7 +32,7 @@ GHOSTkit Example
 # on the Main page, then:
 mkdir build-ghostkit
 cd build-ghostkit
-cmake ../GHOST/ghost-kit/ -DCMAKE_INSTALL_PREFIX={full_build_direcotry} -DCMAKE_BUILD_TYPE=debug
+cmake ../GHOST/ghost-kit/ -DDEP_TREE={full_build_direcotry} -DCMAKE_BUILD_TYPE=debug
 gmake
 ```
 
@@ -42,6 +42,6 @@ LFM Example
 # on the Main page, then:
 mkdir build-lfm
 cd build-lfm
-cmake ../GHOST/ghost-kit/lfm/ -DCMAKE_INSTALL_PREFIX={full_build_direcotry} -DCMAKE_BUILD_TYPE=debug
+cmake ../GHOST/ghost-kit/lfm/ -DDEP_TREE={full_build_direcotry} -DCMAKE_BUILD_TYPE=debug
 gmake
 ```
