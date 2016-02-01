@@ -45,3 +45,14 @@ cd build-lfm
 cmake ../GHOST/ghost-kit/lfm/ -DDEP_TREE={dep_tree_build_dir} -DDEBUG=true
 gmake
 ```
+
+## Current Sub-projects  
+| Project | Directory | Notes  |
+|:-------:|:---------:|:------:|
+| GHOSTkit| GHOST/ghost-kit | Builds entire GhostKit Plugin |
+| LFM   | GHOST/ghost-kit/lfm | Builds just the LFM reader |
+| Enlil | GHOST/ghost-kit/enlil | Builds just the Enlil Reader |
+| cxForm | GHOST/ghost-kit/cxForm | Builds the Transform Tools |
+| CDAweb | GHOST/ghost-kit/CDAweb | Builds the NASA CDAweb interface tools |
+| gkPlot | GHOST/ghost-kit/gkPlot  | Builds arbitrary grid helper source |
+| SwFT | GHOST/ghost-kit/SwFT | Builds Experimental control interface (not built by default) |
