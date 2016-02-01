@@ -7,4 +7,9 @@ If you would like to develop for GHOSTkit:
 1. Build the GHOSTkit independently of the dependency tree with debug symbols turned on.
 1. Create branch for you development in the source directory
 1. Edit files
-1. Build in the independent directory (not the master build directory)
+1. Build/Test in the independent directory (not the master build directory)
+
+## More Details
+The GHOSTkit build system has multiple points of entry to facilitate easier development.  The Head of the build tree is the GHOST directory itself.  The CMakeLists.txt file in this directory will build all dependencies and the release version of the plugin.  The ghost-kit subdirectory also contains a CMakeLists.txt file that builds ONLY the plugin (not the dependencies) and requires a  pointer to the previously compiled dependencies.
+
+### Subproject Example
