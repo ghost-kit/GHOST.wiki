@@ -24,7 +24,9 @@ Here are a couple of examples for building components independent of the full bu
 ```
 These build directories can be used to facilitate rapid startup of development.
 
-GHOSTkit Example
+**(NOTE: These examples are being updated... they may or may not work yet)**
+
+GHOST kit Example 
 ``` bash
 # First Compile the full dependency tree as per the instructions 
 # on the Main page, then:
