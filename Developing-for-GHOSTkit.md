@@ -13,7 +13,7 @@ If you would like to develop for GHOSTkit:
 The GHOSTkit build system has multiple points of entry to facilitate easier development.  The Head of the build tree is the GHOST directory itself.  The CMakeLists.txt file in this directory will build all dependencies and the release version of the plugin.  The ghost-kit subdirectory also contains a CMakeLists.txt file that builds ONLY the plugin (not the dependencies) and requires a  pointer to the previously compiled dependencies.
 
 ### Subproject Examples
-Here are a couple of examples for building components independent of the full build.  These builds REQUIRE that the full build has been performed, but once performed for the version of ParaView your are building against, it is not necessary to rebuild anything in the full dependency tree. If building on Geyser the full builds are already completed for ParaView 4.1 and ParaView 4.4.  The directories are:
+Here are a couple of examples for building components independent of the full build.  These builds REQUIRE that the full build has been performed, but once performed for the version of ParaView your are building against, it is not necessary to rebuild anything in the full dependency tree. If building on Geyser the full dependency tree  builds are already completed for ParaView 4.1 and ParaView 4.4.  The directories are:
 
 ```bash
 # ParaView v. 4.1
