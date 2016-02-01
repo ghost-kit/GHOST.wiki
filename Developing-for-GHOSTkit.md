@@ -26,7 +26,7 @@ These build directories can be used to facilitate rapid startup of development.
 
 **(NOTE: These examples are being updated... they may or may not work yet)**
 
-GHOST kit Example 
+GHOSTkit Example 
 ``` bash
 # First Compile the full dependency tree as per the instructions 
 # on the Main page, then:
