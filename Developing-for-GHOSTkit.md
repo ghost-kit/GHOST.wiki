@@ -14,9 +14,10 @@ The GHOSTkit build system has multiple points of entry to facilitate easier deve
 
 ### Subproject Example
 ``` bash
-# First Compile the full dependency tree as per the instructions on the Main page, then:
+# First Compile the full dependency tree as per the instructions 
+# on the Main page, then:
 mkdir build-ghostkit
 cd build-ghostkit
-cmake ../GHOST/ghost-kit/ -DCMAKE_INSTALL_PREFIX={dependency_tree_build_direcotry}
+cmake ../GHOST/ghost-kit/ -DCMAKE_INSTALL_PREFIX={full_build_direcotry}
 gmake
 ```
