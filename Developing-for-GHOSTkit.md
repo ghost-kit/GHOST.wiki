@@ -12,12 +12,25 @@ If you would like to develop for GHOSTkit:
 ## More Details
 The GHOSTkit build system has multiple points of entry to facilitate easier development.  The Head of the build tree is the GHOST directory itself.  The CMakeLists.txt file in this directory will build all dependencies and the release version of the plugin.  The ghost-kit subdirectory also contains a CMakeLists.txt file that builds ONLY the plugin (not the dependencies) and requires a  pointer to the previously compiled dependencies.
 
-### Subproject Example
+### Subproject Examples
+Here are a couple of examples for building components independent of the full build.  These builds REQUIRE that the full build has been performed, but once performed for the version of ParaView your are building against, it is not necessary to rebuild anything in the full dependency tree. 
+
+GHOSTkit Example
 ``` bash
 # First Compile the full dependency tree as per the instructions 
 # on the Main page, then:
 mkdir build-ghostkit
 cd build-ghostkit
 cmake ../GHOST/ghost-kit/ -DCMAKE_INSTALL_PREFIX={full_build_direcotry} -DCMAKE_BUILD_TYPE=debug
+gmake
+```
+
+LFM Example
+``` bash
+# First Compile the full dependency tree as per the instructions 
+# on the Main page, then:
+mkdir build-lfm
+cd build-lfm
+cmake ../GHOST/ghost-kit/lfm/ -DCMAKE_INSTALL_PREFIX={full_build_direcotry} -DCMAKE_BUILD_TYPE=debug
 gmake
 ```
