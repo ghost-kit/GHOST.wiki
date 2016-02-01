@@ -16,7 +16,10 @@ The GHOSTkit build system has multiple points of entry to facilitate easier deve
 Here are a couple of examples for building components independent of the full build.  These builds REQUIRE that the full build has been performed, but once performed for the version of ParaView your are building against, it is not necessary to rebuild anything in the full dependency tree. If building on Geyser the full builds are already completed for ParaView 4.1 and ParaView 4.4.  The directories are:
 
 ```bash
+# ParaView v. 4.1
 \glade\scratch\jmurphy\ghost\builds\geyser\4.1
+
+# ParaView v. 4.4
 \glade\scratch\jmurphy\ghost\builds\geyser\4.4
 ```
 These build directories can be used to facilitate rapid startup of development.
